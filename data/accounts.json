@@ -18,5 +18,15 @@
     "passwordHash": "227e6294c4f177e6139ab1c9fe676e610b25a044bae3a21c66fff97fb3b085ebcf15365aa0c16e371a7706bd87161bb1872b660c2bf9dfd68865d88f15461503",
     "profileImage": "",
     "createdAt": "2026-11-24T10:50:27.129Z"
+  },
+  "lucasbrenner717+a9d0ed@gmail.com": {
+    "fullName": "Lucas Brenner",
+    "email": "lucasbrenner717+a9d0ed@gmail.com",
+    "country": "NG",
+    "phone": "08049069097",
+    "passwordSalt": "828ad52e4d892ceb1bf9751c95999be5",
+    "passwordHash": "11623a0573e1bcfe7e27017119b9df2539710466b30ba9bb4f582f243a408c2633f9facc4abb7dc291c349220c68c77d401dc4a364e343d4762274fddc72e71b",
+    "profileImage": "",
+    "createdAt": "2026-11-26T16:31:07.791Z"
   }
 }
