@@ -28,5 +28,15 @@
     "passwordHash": "11623a0573e1bcfe7e27017119b9df2539710466b30ba9bb4f582f243a408c2633f9facc4abb7dc291c349220c68c77d401dc4a364e343d4762274fddc72e71b",
     "profileImage": "",
     "createdAt": "2026-11-26T16:31:07.791Z"
+  },
+  "nicolesavage9872@euploading.com": {
+    "fullName": "Nicole Savage",
+    "email": "nicolesavage9872@euploading.com",
+    "country": "US",
+    "phone": "12015552309",
+    "passwordSalt": "5186d4160c055d32e6cbeb5e2a38164a",
+    "passwordHash": "24d94a54514b761c535eaa800772c5783f07bdd7b7e72ece3dda13b3ed75672b92982c81d194cb5077d014de5544afeafc0f8556812e27eed0ddc6a94cc0aeee",
+    "profileImage": "",
+    "createdAt": "2026-11-30T06:30:42.378Z"
   }
 }
