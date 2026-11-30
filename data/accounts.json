@@ -38,5 +38,15 @@
     "passwordHash": "24d94a54514b761c535eaa800772c5783f07bdd7b7e72ece3dda13b3ed75672b92982c81d194cb5077d014de5544afeafc0f8556812e27eed0ddc6a94cc0aeee",
     "profileImage": "",
     "createdAt": "2026-11-30T06:30:42.378Z"
+  },
+  "leonardugarte3617@euploading.com": {
+    "fullName": "Leonard Ugarte",
+    "email": "leonardugarte3617@euploading.com",
+    "country": "US",
+    "phone": "12015551770",
+    "passwordSalt": "6de0c9c4292cda24f8a741bac569e82a",
+    "passwordHash": "95eeb4187f77d97fd91d59388c1282fc2d9bc834579c7fbd248a805e7fbe9f9480824e2a6e760491cc85cbd4543351eab2609d1f4c57ada0cf9ab8708c443d11",
+    "profileImage": "",
+    "createdAt": "2026-11-30T16:09:14.870Z"
   }
 }
