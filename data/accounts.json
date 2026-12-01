@@ -48,5 +48,15 @@
     "passwordHash": "95eeb4187f77d97fd91d59388c1282fc2d9bc834579c7fbd248a805e7fbe9f9480824e2a6e760491cc85cbd4543351eab2609d1f4c57ada0cf9ab8708c443d11",
     "profileImage": "",
     "createdAt": "2026-11-30T16:09:14.870Z"
+  },
+  "blkm9okca04al@euploading.com": {
+    "fullName": "Daniel Mercer",
+    "email": "blkm9okca04al@euploading.com",
+    "country": "US",
+    "phone": "14159614130",
+    "passwordSalt": "f7803d7be03297b77971a817b62f2ce2",
+    "passwordHash": "0e0178a5b45c2246a530b89e86bb148517e651b2ffd6530c4e5f81a9995b194f83f1592a4a072d548846d3f4774c3596cf35d7b367ec29f5bd0c4964788d7f21",
+    "profileImage": "",
+    "createdAt": "2026-12-01T00:06:58.062Z"
   }
 }
