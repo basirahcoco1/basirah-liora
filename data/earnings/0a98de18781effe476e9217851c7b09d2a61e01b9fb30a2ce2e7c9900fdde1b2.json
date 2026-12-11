@@ -1,0 +1,28 @@
+{
+  "email": "roseveltdavis80@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 3856,
+    "video": 7318.49,
+    "total": 11174.49
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1796981173142",
+      "type": "leisure",
+      "amount": 3856,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-11T09:28:48.257Z"
+    },
+    {
+      "id": "chowdeck:f7646d4d-7f02-4193-9c07-17693b2dc965",
+      "type": "video",
+      "amount": 7318.49,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-11T09:28:48.257Z"
+    }
+  ],
+  "updatedAt": "2026-12-11T09:28:48.257Z"
+}
