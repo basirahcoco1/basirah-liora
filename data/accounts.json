@@ -58,5 +58,15 @@
     "passwordHash": "0e0178a5b45c2246a530b89e86bb148517e651b2ffd6530c4e5f81a9995b194f83f1592a4a072d548846d3f4774c3596cf35d7b367ec29f5bd0c4964788d7f21",
     "profileImage": "",
     "createdAt": "2026-12-01T00:06:58.062Z"
+  },
+  "roseveltdavis80@gmail.com": {
+    "fullName": "Julius Adedeji",
+    "email": "roseveltdavis80@gmail.com",
+    "country": "NG",
+    "phone": "08167100744",
+    "passwordSalt": "e8d664e42b9066aed3d9620f95468eb6",
+    "passwordHash": "d1345b0c73026f19b0e4e8522d133c7708e1f9355b9578d4eec7274b7323d9dbdc21d0fa454746905bdfb41e1f4026218b90ac9f4631aabb447b7381e6cf28f3",
+    "profileImage": "",
+    "createdAt": "2026-12-11T09:24:19.050Z"
   }
 }
